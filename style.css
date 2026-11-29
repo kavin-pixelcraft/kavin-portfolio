@@ -729,18 +729,18 @@ img {
 }
 
 .browser-mock {
-  width: min(100%, 260px);
+  width: min(100%, 285px);
   border: 1px solid var(--border);
   border-radius: 12px;
   background: var(--surface);
   box-shadow: 0 22px 40px -26px rgba(var(--accent-rgb), 0.32);
-  transform: rotate(-2deg);
   overflow: hidden;
-  transition: transform 0.4s var(--ease);
+  transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease);
 }
 
 .project-card:hover .browser-mock {
-  transform: rotate(0deg) translateY(-2px);
+  transform: translateY(-4px);
+  box-shadow: 0 28px 45px -24px rgba(var(--accent-rgb), 0.38);
 }
 
 .browser-bar {
@@ -766,7 +766,7 @@ img {
 
 .browser-mock img {
   width: 100%;
-  height: 180px;
+  height: 215px;
   object-fit: cover;
   object-position: top;
   display: block;
@@ -845,6 +845,19 @@ img {
 
 .project-chips {
   margin-top: 1.3rem;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.35rem;
+}
+
+.project-note {
+  margin-top: 0.75rem;
+  font-size: 0.78rem;
+  color: var(--muted);
 }
 
 /* ---------- Contact ---------- */
