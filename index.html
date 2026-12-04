@@ -5,10 +5,30 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Kavin | Frontend Developer</title>
+  <title>Kavin | Frontend &amp; Full-Stack Web Developer</title>
 
   <meta name="description"
-    content="Kavin's personal portfolio showcasing frontend development skills and projects.">
+    content="Kavin is a Frontend & Full-Stack Web Developer building responsive business websites and practical full-stack web applications with React, TypeScript, Node.js, Express, and MongoDB.">
+  <link rel="canonical" href="https://kavin-pixelcraft-portfolio.vercel.app/">
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kavin-pixelcraft-portfolio.vercel.app/">
+  <meta property="og:title" content="Kavin | Frontend &amp; Full-Stack Web Developer">
+  <meta property="og:description"
+    content="Portfolio of Kavin — responsive business websites and full-stack web applications built with React, TypeScript, Node.js, Express, and MongoDB.">
+  <meta property="og:image" content="https://kavin-pixelcraft-portfolio.vercel.app/images/portfolio-preview.png">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kavin | Frontend &amp; Full-Stack Web Developer">
+  <meta name="twitter:description"
+    content="Portfolio of Kavin — responsive business websites and full-stack web applications built with React, TypeScript, Node.js, Express, and MongoDB.">
+  <meta name="twitter:image" content="https://kavin-pixelcraft-portfolio.vercel.app/images/portfolio-preview.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23590907'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='34' fill='%23fbf3e3'%3EK%3C/text%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,16 +60,17 @@
       </a>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#services">Services</a></li>
         <li><a href="#projects">Work</a></li>
+        <li><a href="#why-work-with-me">Why Me</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
 
       <div class="nav-actions">
         <a href="#contact" class="btn btn-primary btn-sm nav-cta">
-          Let's talk
+          Start a Project
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
             stroke-linecap="round" stroke-linejoin="round">
             <path d="M5 12h14M13 6l6 6-6 6" />
@@ -72,25 +93,26 @@
     <!-- Hero Section -->
     <section class="hero container" id="home">
       <div class="hero-content">
-        <p class="hero-kicker">Frontend Developer</p>
+        <p class="hero-kicker">Kavin · Available for Junior Roles &amp; Freelance</p>
 
-        <h1 class="hero-name">Kavin</h1>
+        <h1 class="hero-name">Frontend &amp; Full-Stack Web Developer</h1>
 
         <p class="hero-role">
-          I am a
-          <span class="type-wrap"><span class="type-text" id="type-text">Frontend Developer</span><span
+          Building
+          <span class="type-wrap"><span class="type-text" id="type-text">Responsive Business Websites</span><span
               class="type-caret" aria-hidden="true"></span></span>
         </p>
 
         <p class="hero-lead">
-          I'm Kavin, an aspiring frontend developer from India. I build
-          clean, responsive websites with HTML, CSS and JavaScript, and
-          I'm looking for an internship or junior role to keep growing.
+          I build modern, responsive websites and practical web applications
+          for businesses. I enjoy turning ideas into clean, functional digital
+          experiences using HTML5, CSS3, JavaScript, React, TypeScript,
+          Node.js, Express, and MongoDB — backed by live working demonstrations.
         </p>
 
         <div class="hero-actions">
-          <a href="#about" class="btn btn-primary">
-            About me
+          <a href="#projects" class="btn btn-primary">
+            View My Work
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M5 12h14M13 6l6 6-6 6" />
@@ -98,23 +120,31 @@
           </a>
 
           <a href="#contact" class="btn btn-outline">
-            Contact me
+            Let's Discuss Your Project
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M4 6h16v12H4zM4 7l8 6 8-6" />
             </svg>
           </a>
         </div>
+
+        <a href="#why-work-with-me" class="hero-profile-link">
+          Explore My Developer Profile
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
       </div>
 
       <div class="hero-portrait">
         <div class="portrait-frame">
-          <img src="profile.jpg" alt="Portrait of Kavin" width="520" height="520">
+          <img src="profile.jpg" alt="Portrait of Kavin, Frontend and Full-Stack Web Developer" width="520" height="520">
           <span class="portrait-fallback" aria-hidden="true">K</span>
         </div>
         <span class="portrait-badge">
           <span class="status-dot"></span>
-          Open to work
+          Open to roles &amp; projects
         </span>
       </div>
     </section>
@@ -123,21 +153,25 @@
     <section class="section container" id="about">
       <div class="section-head reveal">
         <p class="eyebrow"><span>01</span> About</p>
-        <h2 class="section-title">A little about me</h2>
+        <h2 class="section-title">Practical engineering with a focus on usability</h2>
       </div>
 
       <div class="about-grid">
         <div class="about-copy reveal">
           <p class="lead">
-            I'm Kavin, an aspiring frontend developer based in India. I
-            enjoy turning ideas into neat, responsive websites that are
-            easy to use on any screen.
+            I'm Kavin, a frontend and full-stack web developer based in India.
+            I build responsive websites and end-to-end web applications designed
+            around real workflows, clear interfaces, and reliable data handling.
           </p>
           <p>
-            I learn by building — every project is a chance to practise
-            layout, accessibility and writing cleaner code. Right now I'm
-            looking for an internship or junior role where I can keep
-            growing as a developer.
+            Across my projects, I focus on semantic HTML, responsive CSS
+            layouts, clean TypeScript and JavaScript, REST API integration,
+            and structured database design. I take time to understand the
+            technologies I use, test edge cases, and keep code maintainable.
+          </p>
+          <p>
+            I am open to junior frontend or full-stack developer roles as well
+            as freelance website and custom web application projects.
           </p>
         </div>
 
@@ -145,28 +179,32 @@
           <dl class="facts">
             <div>
               <dt>Role</dt>
-              <dd>Frontend Developer</dd>
+              <dd>Frontend &amp; Full-Stack</dd>
             </div>
             <div>
               <dt>Focus</dt>
-              <dd>Responsive UI &amp; layout</dd>
+              <dd>Websites &amp; Web Apps</dd>
             </div>
             <div>
-              <dt>Stack</dt>
-              <dd>HTML · CSS · JavaScript</dd>
+              <dt>Core Stack</dt>
+              <dd>React · TypeScript · Node.js</dd>
+            </div>
+            <div>
+              <dt>Database</dt>
+              <dd>MongoDB · Mongoose</dd>
             </div>
             <div>
               <dt>Location</dt>
               <dd>India</dd>
             </div>
             <div>
-              <dt>Status</dt>
-              <dd class="open-status"><span class="status-dot"></span> Open to work</dd>
+              <dt>Availability</dt>
+              <dd class="open-status"><span class="status-dot"></span> Junior Roles &amp; Freelance</dd>
             </div>
           </dl>
 
           <a href="#contact" class="facts-link">
-            Say hello
+            Get in touch
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M5 12h14M13 6l6 6-6 6" />
@@ -179,10 +217,10 @@
     <!-- Skills Section -->
     <section class="section container" id="skills">
       <div class="section-head reveal">
-        <p class="eyebrow"><span>02</span> Expertise</p>
-        <h2 class="section-title">My skills</h2>
+        <p class="eyebrow"><span>02</span> Skills &amp; Technology</p>
+        <h2 class="section-title">Technologies I work with</h2>
         <p class="section-lead">
-          A practical foundation, built through hands-on practice.
+          Tools and technologies applied across my frontend and full-stack projects.
         </p>
       </div>
 
@@ -195,13 +233,14 @@
                 <path d="M8 6l-4 6 4 6M16 6l4 6-4 6" />
               </svg>
             </span>
-            <h3>Structure</h3>
+            <h3>Frontend</h3>
           </div>
           <ul class="chips">
             <li>HTML5</li>
-            <li>Semantic markup</li>
-            <li>Forms</li>
-            <li>Accessibility</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React</li>
+            <li>TypeScript</li>
           </ul>
         </article>
 
@@ -210,16 +249,17 @@
             <span class="card-icon">
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"
                 stroke-linecap="round" stroke-linejoin="round">
-                <path d="M4 7h16M4 12h10M4 17h16" />
+                <rect x="3" y="4" width="18" height="6" rx="2" />
+                <rect x="3" y="14" width="18" height="6" rx="2" />
+                <path d="M7 7h.01M7 17h.01" />
               </svg>
             </span>
-            <h3>Styling</h3>
+            <h3>Backend</h3>
           </div>
           <ul class="chips">
-            <li>CSS3</li>
-            <li>Flexbox</li>
-            <li>Grid</li>
-            <li>Media queries</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>REST APIs</li>
           </ul>
         </article>
 
@@ -228,15 +268,16 @@
             <span class="card-icon">
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"
                 stroke-linecap="round" stroke-linejoin="round">
-                <path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z" />
+                <ellipse cx="12" cy="5" rx="8" ry="3" />
+                <path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" />
+                <path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3" />
               </svg>
             </span>
-            <h3>Interactivity</h3>
+            <h3>Database</h3>
           </div>
           <ul class="chips">
-            <li>JavaScript</li>
-            <li>DOM</li>
-            <li>Events</li>
+            <li>MongoDB</li>
+            <li>Mongoose</li>
           </ul>
         </article>
 
@@ -257,239 +298,422 @@
             <li>Git</li>
             <li>GitHub</li>
             <li>VS Code</li>
+            <li>Vercel</li>
           </ul>
         </article>
       </div>
     </section>
 
-    
-<!-- Projects Section -->
-<section class="section container" id="projects">
-  <div class="section-head reveal">
-    <p class="eyebrow"><span>03</span> Work</p>
-    <h2 class="section-title">What I've built</h2>
-    <p class="section-lead">
-      A selection of websites I've built while learning frontend development.
-    </p>
-  </div>
-
-  <!-- Featured Project: DairyFlow -->
-  <article class="project-card card reveal">
-    <div class="project-visual">
-      <div class="browser-mock">
-        <div class="browser-bar"><i></i><i></i><i></i></div>
-        <img
-          src="images/dairyflow-preview.png"
-          alt="DairyFlow — Dairy Collection Management System preview"
-          loading="lazy">
-      </div>
-    </div>
-
-    <div class="project-body">
-      <div class="project-meta">
-        <span class="project-tag">Featured · Full-stack platform</span>
-        <span class="project-year">2026</span>
+    <!-- Services Section -->
+    <section class="section container" id="services">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span>03</span> Services</p>
+        <h2 class="section-title">How I can help your business</h2>
+        <p class="section-lead">
+          Practical web development services tailored for small businesses,
+          service providers, and custom operational workflows.
+        </p>
       </div>
 
-      <h3>DairyFlow — Dairy Collection Management System</h3>
+      <div class="services-grid">
+        <article class="service-card card reveal">
+          <div class="service-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2" />
+                <path d="M8 21h8M12 18v3" />
+              </svg>
+            </span>
+            <h3>Business Website Development</h3>
+          </div>
+          <ul class="service-list">
+            <li>Responsive business websites</li>
+            <li>Restaurant and service-business websites</li>
+            <li>Professional company websites</li>
+            <li>Website improvements and maintenance</li>
+          </ul>
+        </article>
 
-      <p>
-        A full-stack dairy management platform for farmer records, milk
-        collection, Fat/SNF-based pricing, payment tracking, and analytics.
-      </p>
+        <article class="service-card card reveal" style="--delay: .08s">
+          <div class="service-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 5h16v14H4z" />
+                <path d="M4 9h16M9 14h6" />
+              </svg>
+            </span>
+            <h3>Landing Page Development</h3>
+          </div>
+          <ul class="service-list">
+            <li>Modern landing pages</li>
+            <li>Product and service presentation</li>
+            <li>Responsive layouts across devices</li>
+            <li>Clear contact and enquiry sections</li>
+          </ul>
+        </article>
 
-      <ul class="chips project-chips">
-        <li>React</li>
-        <li>TypeScript</li>
-        <li>Node.js</li>
-        <li>Express</li>
-        <li>MongoDB Atlas</li>
-        <li>Tailwind CSS</li>
-        <li>JWT</li>
-        <li>Zod</li>
-        <li>Recharts</li>
-      </ul>
-
-      <div class="project-actions">
-        <a
-          href="https://dairy-collection-management-system.vercel.app/"
-          class="btn btn-primary"
-          target="_blank"
-          rel="noopener noreferrer">
-          Live Demo
-        </a>
-
-        <a
-          href="https://github.com/kavin-pixelcraft/dairy-collection-management-system"
-          class="btn btn-outline"
-          target="_blank"
-          rel="noopener noreferrer">
-          GitHub
-        </a>
+        <article class="service-card card reveal" style="--delay: .16s">
+          <div class="service-head">
+            <span class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 19h16M7 16V9M12 16V5M17 16v-4" />
+              </svg>
+            </span>
+            <h3>Custom Web Application Development</h3>
+          </div>
+          <ul class="service-list">
+            <li>Admin dashboards</li>
+            <li>Data management systems</li>
+            <li>Business workflow applications</li>
+            <li>Authentication and role-based access where required</li>
+          </ul>
+        </article>
       </div>
 
-      <p class="project-note">
-        Completed and deployed full-stack application.
-      </p>
-    </div>
-  </article>
-
-  <!-- Project 1: Personal Portfolio -->
-  <article class="project-card card reveal">
-    <div class="project-visual">
-      <div class="browser-mock">
-        <div class="browser-bar"><i></i><i></i><i></i></div>
-        <img
-          src="images/portfolio-preview.png"
-          alt="Personal Portfolio website preview"
-          loading="lazy">
-      </div>
-    </div>
-
-    <div class="project-body">
-      <div class="project-meta">
-        <span class="project-tag">Personal project</span>
-        <span class="project-year">2026</span>
-      </div>
-
-      <h3>Personal Portfolio</h3>
-
-      <p>
-        A personal portfolio website built from scratch to showcase
-        my frontend development skills, projects and contact details.
-      </p>
-
-      <ul class="chips project-chips">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Responsive</li>
-      </ul>
-
-      <div class="project-actions">
-        <a
-          href="https://kavin-pixelcraft-portfolio.vercel.app"
-          class="btn btn-primary"
-          target="_blank"
-          rel="noopener noreferrer">
-          Live Demo
+      <div class="services-cta reveal">
+        <a href="#contact" class="btn btn-primary">
+          Discuss Your Project
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
         </a>
       </div>
+    </section>
 
-      <p class="project-note">
-        Frontend showcase project. Continuously updated with new builds.
-      </p>
-    </div>
-  </article>
-
-  <!-- Project 2: Spice Garden -->
-  <article class="project-card card reveal">
-    <div class="project-visual">
-      <div class="browser-mock">
-        <div class="browser-bar"><i></i><i></i><i></i></div>
-        <img
-          src="images/spice-garden-preview.png"
-          alt="Spice Garden restaurant website preview"
-          loading="lazy">
-      </div>
-    </div>
-
-    <div class="project-body">
-      <div class="project-meta">
-        <span class="project-tag">Restaurant website</span>
-        <span class="project-year">2026</span>
+    <!-- Projects Section -->
+    <section class="section container" id="projects">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span>04</span> Work</p>
+        <h2 class="section-title">Selected projects</h2>
+        <p class="section-lead">
+          A featured full-stack application alongside responsive frontend
+          demonstrations.
+        </p>
       </div>
 
-      <h3>Spice Garden</h3>
+      <div class="projects-list">
+        <!-- Featured Project: DairyFlow -->
+        <article class="project-card project-card--featured card reveal">
+          <div class="project-visual">
+            <div class="browser-mock">
+              <div class="browser-bar"><i></i><i></i><i></i></div>
+              <img
+                src="images/dairyflow-preview.png"
+                alt="DairyFlow — Dairy Collection Management System dashboard preview"
+                width="800"
+                height="533"
+                loading="lazy">
+            </div>
+          </div>
 
-      <p>
-        A modern, responsive restaurant website featuring an
-        interactive food menu, mobile navigation and a reservation
-        enquiry form with frontend validation.
-      </p>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">Featured · Full-stack application</span>
+              <span class="project-year">2026</span>
+            </div>
 
-      <ul class="chips project-chips">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Responsive</li>
-      </ul>
+            <h3>DairyFlow — Dairy Collection Management System</h3>
 
-      <div class="project-actions">
-        <a
-          href="https://spice-garden-restaurant-website-demo.netlify.app"
-          class="btn btn-primary"
-          target="_blank"
-          rel="noopener noreferrer">
-          Live Demo
-        </a>
+            <p>
+              Built to replace manual dairy collection registers with a structured
+              full-stack platform for farmer records, milk collection, Fat/SNF-based
+              pricing, payment settlements, and analytics.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Farmer management, milk collection tracking, and Fat/SNF pricing matrix</li>
+              <li>Payment and settlement ledger, reports, and Recharts analytics</li>
+              <li>Admin and Operator roles with JWT auth and MongoDB Atlas storage</li>
+            </ul>
+
+            <ul class="chips project-chips">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>MongoDB Atlas</li>
+              <li>Tailwind CSS</li>
+              <li>JWT</li>
+              <li>Zod</li>
+              <li>Recharts</li>
+            </ul>
+
+            <div class="project-actions">
+              <a
+                href="https://dairy-collection-management-system.vercel.app/"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer">
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/kavin-pixelcraft/dairy-collection-management-system"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-outline"
+                id="open-dairyflow-case-study"
+                aria-haspopup="dialog"
+                aria-controls="case-study-modal">
+                View Case Study
+              </button>
+            </div>
+
+            <p class="project-note">
+              Completed and deployed full-stack application.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 2: Spice Garden -->
+        <article class="project-card card reveal">
+          <div class="project-visual">
+            <div class="browser-mock">
+              <div class="browser-bar"><i></i><i></i><i></i></div>
+              <img
+                src="images/spice-garden-preview.png"
+                alt="Spice Garden restaurant website preview"
+                width="800"
+                height="533"
+                loading="lazy">
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">Demo · Restaurant website</span>
+              <span class="project-year">2026</span>
+            </div>
+
+            <h3>Spice Garden</h3>
+
+            <p>
+              Designed to give a local restaurant a clean online presence with an
+              interactive menu, mobile navigation, and reservation enquiry flow.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Category-filtered food menu and responsive mobile drawer</li>
+              <li>Reservation enquiry form with client-side validation</li>
+            </ul>
+
+            <ul class="chips project-chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive</li>
+            </ul>
+
+            <div class="project-actions">
+              <a
+                href="https://spice-garden-restaurant-website-demo.netlify.app"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer">
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/kavin-pixelcraft/spice-garden-restaurant-website"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
+              </a>
+            </div>
+
+            <p class="project-note">
+              Frontend demonstration project. Reservation form simulates enquiries without backend processing.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 3: Sparkle Cleaning Services -->
+        <article class="project-card card reveal">
+          <div class="project-visual">
+            <div class="browser-mock">
+              <div class="browser-bar"><i></i><i></i><i></i></div>
+              <img
+                src="images/sparkle-cleaning-preview.png"
+                alt="Sparkle Cleaning Services website preview"
+                width="800"
+                height="533"
+                loading="lazy">
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">Demo · Service business website</span>
+              <span class="project-year">2026</span>
+            </div>
+
+            <h3>Sparkle Cleaning Services</h3>
+
+            <p>
+              Created to showcase how a service business can present packages,
+              pricing tiers, and service booking requests clearly on desktop and mobile.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Service cards and 3-tier pricing that pre-fill the booking form</li>
+              <li>Inline form validation with simulated confirmation summary modal</li>
+            </ul>
+
+            <ul class="chips project-chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive</li>
+            </ul>
+
+            <div class="project-actions">
+              <a
+                href="https://github.com/kavin-pixelcraft/sparkle-cleaning-services"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
+              </a>
+            </div>
+
+            <p class="project-note">
+              Frontend demonstration project. Booking form simulates reservation enquiries; source code available on GitHub.
+            </p>
+          </div>
+        </article>
+
+        <!-- Project 4: Personal Portfolio -->
+        <article class="project-card card reveal">
+          <div class="project-visual">
+            <div class="browser-mock">
+              <div class="browser-bar"><i></i><i></i><i></i></div>
+              <img
+                src="images/portfolio-preview.png"
+                alt="Personal Portfolio website preview"
+                width="800"
+                height="533"
+                loading="lazy">
+            </div>
+          </div>
+
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="project-tag">Personal project</span>
+              <span class="project-year">2026</span>
+            </div>
+
+            <h3>Personal Portfolio</h3>
+
+            <p>
+              A lightweight, framework-free portfolio site built to present my
+              development work, technical stack, and services with accessible UI.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Semantic HTML5, responsive CSS Grid/Flexbox, and reduced-motion support</li>
+              <li>Scroll spy, reveal animations, clipboard email action, and case study modal</li>
+            </ul>
+
+            <ul class="chips project-chips">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Responsive</li>
+            </ul>
+
+            <div class="project-actions">
+              <a
+                href="https://kavin-pixelcraft-portfolio.vercel.app/"
+                class="btn btn-primary"
+                target="_blank"
+                rel="noopener noreferrer">
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/kavin-pixelcraft/kavin-portfolio"
+                class="btn btn-outline"
+                target="_blank"
+                rel="noopener noreferrer">
+                GitHub
+              </a>
+            </div>
+
+            <p class="project-note">
+              Live portfolio site deployed on Vercel.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Why Work With Me Section -->
+    <section class="section container" id="why-work-with-me">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span>05</span> Developer Profile</p>
+        <h2 class="section-title">Why work with me</h2>
+        <p class="section-lead">
+          Practical engineering habits demonstrated across deployed frontend and full-stack work.
+        </p>
       </div>
 
-      <p class="project-note">
-        Frontend demo project. Reservation form does not process actual bookings.
-      </p>
-    </div>
-  </article>
+      <div class="qualities-grid reveal">
+        <article class="quality-item card">
+          <h3>Practical Project Building</h3>
+          <p>Experience taking applications from initial structure and UI layout through to live deployment.</p>
+        </article>
 
-  <!-- Project 3: Sparkle Cleaning Services -->
-  <article class="project-card card reveal">
-    <div class="project-visual">
-      <div class="browser-mock">
-        <div class="browser-bar"><i></i><i></i><i></i></div>
-        <img
-          src="images/sparkle-cleaning-preview.png"
-          alt="Sparkle Cleaning Services website preview"
-          loading="lazy">
+        <article class="quality-item card">
+          <h3>Frontend &amp; Backend Fundamentals</h3>
+          <p>Solid grounding in semantic HTML, CSS, JavaScript, TypeScript, React, Node.js, and Express.</p>
+        </article>
+
+        <article class="quality-item card">
+          <h3>API &amp; Database Integration</h3>
+          <p>Building structured REST APIs, request validation with Zod, and MongoDB/Mongoose data models.</p>
+        </article>
+
+        <article class="quality-item card">
+          <h3>Responsive UI Development</h3>
+          <p>Creating clean layouts that adapt smoothly across mobile, tablet, and desktop screens.</p>
+        </article>
+
+        <article class="quality-item card">
+          <h3>Auth &amp; Role-Based Access</h3>
+          <p>Implementing JWT authentication, protected routes, and Admin/Operator permission boundaries.</p>
+        </article>
+
+        <article class="quality-item card">
+          <h3>Testing, Debugging &amp; Deployment</h3>
+          <p>Running automated backend test suites, resolving layout/API bugs, and shipping to Vercel and Render.</p>
+        </article>
+
+        <article class="quality-item card quality-item--wide">
+          <h3>Clear Requirements &amp; Communication</h3>
+          <p>Willingness to understand project goals carefully, ask the right questions, and communicate progress clearly.</p>
+        </article>
       </div>
-    </div>
-
-    <div class="project-body">
-      <div class="project-meta">
-        <span class="project-tag">Cleaning service website</span>
-        <span class="project-year">2026</span>
-      </div>
-
-      <h3>Sparkle Cleaning Services</h3>
-
-      <p>
-        A modern, responsive cleaning service business website featuring
-        interactive service cards, transparent 3-tier pricing plans, and
-        a booking enquiry form with frontend validation.
-      </p>
-
-      <ul class="chips project-chips">
-        <li>HTML5</li>
-        <li>CSS3</li>
-        <li>JavaScript</li>
-        <li>Responsive</li>
-      </ul>
-
-      <div class="project-actions">
-        <a
-          href="https://sparkle-cleaning-services-taupe.vercel.app"
-          class="btn btn-primary"
-          target="_blank"
-          rel="noopener noreferrer">
-          Live Demo
-        </a>
-      </div>
-
-      <p class="project-note">
-        Frontend demo project. Booking form simulates reservation enquiries.
-      </p>
-    </div>
-  </article>
-</section>
-
+    </section>
 
     <!-- Contact Section -->
     <section class="section container" id="contact">
       <div class="contact-panel reveal">
-        <p class="eyebrow"><span>04</span> Contact</p>
-        <h2 class="section-title">Let's talk</h2>
+        <p class="eyebrow"><span>06</span> Contact</p>
+        <h2 class="section-title">Have a Project in Mind?</h2>
         <p>
-          Open to internships, junior roles and small website projects.
-          Email is the quickest way to reach me.
+          Whether you need a professional business website or a custom web
+          application, let's discuss your requirements.
         </p>
 
         <a class="contact-email" href="mailto:kavin.pixelcraft@gmail.com">
@@ -497,16 +721,25 @@
         </a>
 
         <div class="contact-actions">
-          <a href="mailto:kavin.pixelcraft@gmail.com" class="btn btn-primary">
-            Send me an email
+          <a href="mailto:kavin.pixelcraft@gmail.com?subject=Project%20Enquiry" class="btn btn-primary">
+            Start a Project
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <path d="M4 6h16v12H4zM4 7l8 6 8-6" />
             </svg>
           </a>
 
+          <a href="https://github.com/kavin-pixelcraft" class="btn btn-outline" target="_blank"
+            rel="noopener noreferrer">
+            GitHub Profile
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+            </svg>
+          </a>
+
           <button class="btn btn-outline" type="button" id="copy-email" data-email="kavin.pixelcraft@gmail.com">
-            Copy email
+            Copy Email
             <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
               stroke-linecap="round" stroke-linejoin="round">
               <rect x="9" y="9" width="11" height="11" rx="2" />
@@ -515,11 +748,88 @@
           </button>
         </div>
 
+        <p class="contact-recruiter">
+          Hiring for a junior frontend or full-stack role?
+          <a href="mailto:kavin.pixelcraft@gmail.com?subject=Developer%20Opportunity">Email me to schedule an interview</a>.
+        </p>
+
         <p class="contact-hint" id="copy-status" role="status" aria-live="polite"></p>
       </div>
     </section>
 
   </main>
+
+  <!-- DairyFlow Case Study Modal -->
+  <div class="modal-backdrop" id="case-study-modal" role="dialog" aria-modal="true"
+    aria-labelledby="case-study-title" hidden>
+    <div class="modal-card" role="document">
+      <div class="modal-head">
+        <div>
+          <p class="eyebrow"><span>Case Study</span> Architecture &amp; Implementation</p>
+          <h2 id="case-study-title">DairyFlow — Dairy Collection Management System</h2>
+        </div>
+        <button type="button" class="modal-close" id="close-case-study" aria-label="Close case study">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="case-grid">
+          <section class="case-block">
+            <h3>Architecture</h3>
+            <p>
+              Structured as a decoupled client-server application with a React 19 +
+              TypeScript + Vite frontend and a Node.js + Express + TypeScript REST API
+              backed by MongoDB Atlas (Mongoose). Route code-splitting via
+              <code>React.lazy</code> and <code>ProtectedRoute</code> guards separate
+              Admin and Operator views.
+            </p>
+          </section>
+
+          <section class="case-block">
+            <h3>Key Implementation Decisions</h3>
+            <ul>
+              <li>Strict integer fixed-point arithmetic (<code>paise</code> for money, <code>centilitres</code> for volume, and <code>tenths</code> for Fat/SNF) to avoid floating-point rounding errors.</li>
+              <li>Configurable Cow and Buffalo Fat/SNF rate matrices with scheduled effective dates and historical rate snapshots on each collection.</li>
+              <li>Atomic MongoDB Atlas transactions for payment reversals and duplicate collection prevention per farmer, date, session, and milk type.</li>
+            </ul>
+          </section>
+
+          <section class="case-block">
+            <h3>Security Measures</h3>
+            <ul>
+              <li>JWT access and refresh token authentication with <code>bcrypt</code> password hashing and session revocation on password updates.</li>
+              <li>Role-based access control (Admin vs. Operator) restricting financial KPIs, payments, and user management to Admins.</li>
+              <li>AES-256-GCM field-level encryption for farmer bank details, Zod schema validation, Helmet headers, rate limiting, and formula-safe CSV exports.</li>
+            </ul>
+          </section>
+
+          <section class="case-block">
+            <h3>Testing &amp; Deployment</h3>
+            <ul>
+              <li>Verified with 13 automated backend test suites (61 tests) using the Node.js native test runner, Supertest, and <code>mongodb-memory-server</code>.</li>
+              <li>TypeScript type-checking across both client and server workspaces.</li>
+              <li>Frontend deployed on Vercel with <code>/api/*</code> reverse proxy, backend hosted on Render, and database on MongoDB Atlas.</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://dairy-collection-management-system.vercel.app/" class="btn btn-primary" target="_blank"
+            rel="noopener noreferrer">
+            Open Live Demo
+          </a>
+          <a href="https://github.com/kavin-pixelcraft/dairy-collection-management-system" class="btn btn-outline"
+            target="_blank" rel="noopener noreferrer">
+            View Source on GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <!-- Footer -->
   <footer class="footer">

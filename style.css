@@ -376,12 +376,11 @@ img {
 }
 
 .hero-name {
-  margin: 0.6rem 0 0.5rem;
-  font-size: clamp(3.2rem, 8.4vw, 5.4rem);
+  margin: 0.65rem 0 0.6rem;
+  font-size: clamp(2.15rem, 4.4vw, 3.25rem);
   font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: -0.03em;
-  text-transform: uppercase;
+  line-height: 1.08;
+  letter-spacing: -0.025em;
 }
 
 .hero-role {
@@ -424,6 +423,31 @@ img {
   flex-wrap: wrap;
   gap: 0.7rem;
   margin-top: 2rem;
+}
+
+.hero-profile-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 1.15rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--accent);
+  transition: color 0.25s ease;
+}
+
+.hero-profile-link svg {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.28s var(--ease);
+}
+
+.hero-profile-link:hover {
+  color: var(--accent-dark);
+}
+
+.hero-profile-link:hover svg {
+  transform: translateX(4px);
 }
 
 /* Portrait */
@@ -861,6 +885,229 @@ img {
   color: var(--muted);
 }
 
+.projects-list {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.project-card--featured {
+  border-color: var(--border-strong);
+}
+
+.project-highlights {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 0.95rem;
+  padding-left: 1rem;
+  list-style: disc;
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+
+/* ---------- Services ---------- */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.service-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.service-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.service-head h3 {
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.service-list {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1.15rem;
+  padding-top: 1.1rem;
+  padding-left: 1.05rem;
+  border-top: 1px solid var(--border);
+  list-style: disc;
+  font-size: 0.87rem;
+  color: var(--muted);
+}
+
+.services-cta {
+  margin-top: 1.6rem;
+}
+
+/* ---------- Why Work With Me ---------- */
+
+.qualities-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.quality-item {
+  padding: 1.35rem;
+}
+
+.quality-item h3 {
+  font-size: 0.98rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+.quality-item p {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.quality-item--wide {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Case Study Modal ---------- */
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background: rgba(42, 16, 14, 0.52);
+  backdrop-filter: blur(4px);
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-card {
+  width: min(100%, 780px);
+  max-height: 88vh;
+  overflow-y: auto;
+  border: 1px solid var(--border-strong);
+  border-radius: 20px;
+  background: var(--surface);
+  box-shadow: 0 30px 70px -24px rgba(42, 16, 14, 0.35);
+}
+
+.modal-head {
+  position: sticky;
+  top: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.4rem 1.6rem;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.modal-head h2 {
+  margin-top: 0.35rem;
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+}
+
+.modal-close {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--border-strong);
+  border-radius: 50%;
+  background: var(--cream-soft);
+  color: var(--ink);
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.modal-close:hover {
+  background: var(--cream);
+  border-color: var(--accent);
+}
+
+.modal-close svg {
+  width: 18px;
+  height: 18px;
+}
+
+.modal-body {
+  padding: 1.5rem 1.6rem 1.8rem;
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.case-block {
+  padding: 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--bg);
+}
+
+.case-block h3 {
+  font-size: 0.96rem;
+  margin-bottom: 0.55rem;
+  color: var(--accent);
+}
+
+.case-block p,
+.case-block li {
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.case-block ul {
+  display: grid;
+  gap: 0.45rem;
+  padding-left: 1rem;
+  list-style: disc;
+}
+
+.case-block code {
+  font-family: var(--font-mono);
+  font-size: 0.8em;
+  padding: 0.08rem 0.32rem;
+  border-radius: 4px;
+  background: var(--cream-soft);
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin-top: 1.4rem;
+}
+
+.contact-recruiter {
+  margin-top: 1.25rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.contact-recruiter a {
+  color: var(--accent);
+  font-weight: 600;
+  border-bottom: 1px dashed var(--sage);
+}
+
+.contact-recruiter a:hover {
+  border-color: var(--accent);
+}
+
 /* ---------- Contact ---------- */
 
 .contact-panel {
@@ -986,7 +1233,12 @@ img {
 /* ---------- Responsive ---------- */
 
 @media (max-width: 1000px) {
-  .skills-grid {
+  .skills-grid,
+  .qualities-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .services-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
@@ -1005,6 +1257,10 @@ img {
   }
 
   .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-profile-link {
     justify-content: center;
   }
 
@@ -1107,6 +1363,17 @@ img {
 
   .skills-grid {
     gap: 0.8rem;
+  }
+
+  .services-grid,
+  .qualities-grid,
+  .case-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .project-actions .btn,
+  .modal-actions .btn {
+    flex: 1 1 100%;
   }
 
   .skill-card {

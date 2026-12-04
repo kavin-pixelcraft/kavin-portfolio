@@ -105,7 +105,11 @@ if ("IntersectionObserver" in window) {
 
 // Typing role line
 const typeTarget = document.getElementById("type-text");
-const roles = ["Frontend Developer", "Web Designer", "JavaScript Learner"];
+const roles = [
+  "Responsive Business Websites",
+  "Full-Stack Web Applications",
+  "Clean User Interfaces"
+];
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 if (typeTarget && !reduceMotion.matches) {
@@ -176,6 +180,37 @@ if (copyButton && copyStatus) {
     resetTimer = window.setTimeout(() => {
       copyStatus.textContent = "";
     }, 2600);
+  });
+}
+
+// DairyFlow Case Study Modal
+const caseModal = document.getElementById("case-study-modal");
+const openCaseBtn = document.getElementById("open-dairyflow-case-study");
+const closeCaseBtn = document.getElementById("close-case-study");
+
+if (caseModal && openCaseBtn && closeCaseBtn) {
+  const openModal = () => {
+    caseModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    closeCaseBtn.focus();
+  };
+
+  const closeModal = () => {
+    if (caseModal.hidden) return;
+    caseModal.hidden = true;
+    document.body.style.overflow = "";
+    openCaseBtn.focus();
+  };
+
+  openCaseBtn.addEventListener("click", openModal);
+  closeCaseBtn.addEventListener("click", closeModal);
+
+  caseModal.addEventListener("click", (event) => {
+    if (event.target === caseModal) closeModal();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && !caseModal.hidden) closeModal();
   });
 }
 
